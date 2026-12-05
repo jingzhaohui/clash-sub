@@ -1,0 +1,32 @@
+name: Update Clash Subscription
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch from Worker
+        run: |
+          curl -fsSL --max-time 60 -A 'Clash Meta for iOS' \
+            -o new.yaml 'https://clash.hijingzhaohui.workers.dev/' || exit 1
+          grep -q '^proxies:' new.yaml || exit 1
+          N=$(grep -c '^  - name:' new.yaml)
+          [ "$N" -lt 30 ] && exit 1
+          mv new.yaml clash.yaml
+          echo "Fetched $N nodes"
+      - name: Commit
+        run: |
+          git config user.name 'bot'
+          git config user.email 'bot@users.noreply.github.com'
+          git add clash.yaml
+          git diff --quiet --cached && echo 'no change' && exit 0
+          git commit -m 'auto update $(date -u +%F\ %H:%M)'
+          git push
+      - name: Purge jsDelivr cache
+        continue-on-error: true
+        run: |
+          curl -fsSL 'https://purge.jsdelivr.net/gh/jingzhaohui/clash-sub@main/clash.yaml' || true
