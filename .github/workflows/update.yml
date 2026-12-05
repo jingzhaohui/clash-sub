@@ -31,7 +31,6 @@ jobs:
           TOP = re.compile(r'^\S')
           VLESS = re.compile(r'^\s+type: "?vless"?\s*$')
           TYPE = re.compile(r'^(\s+)type:')
-          ENC = re.compile(r'^\s+encryption:')
           out, i, n = [], 0, len(lines)
           while i < n:
               line = lines[i]
@@ -62,8 +61,6 @@ jobs:
           open(p, 'w', encoding='utf-8').writelines(out)
           print('normalized')
           PY
-          echo "null count: $(grep -c 'encryption: \"null\"' clash.yaml || true)"
-          echo "none count: $(grep -c 'encryption: \"none\"' clash.yaml || true)"
           python3 -c "import re;s=open('clash.yaml').read();assert 'encryption: \"null\"' not in s;print('no null ok')"
       - name: Commit
         run: |
@@ -73,7 +70,15 @@ jobs:
           git diff --quiet --cached && echo 'no change' && exit 0
           git commit -m 'auto update $(date -u +%F\ %H:%M)'
           git push
-      - name: Purge jsDelivr cache
+      - name: Purge jsDelivr cache and verify
         continue-on-error: true
         run: |
-          curl -fsSL 'https://purge.jsdelivr.net/gh/jingzhaohui/clash-sub@main/clash.yaml' || true
+          EXPECTED=$(sha256sum clash.yaml | cut -d' ' -f1)
+          for i in 1 2 3 4 5 6; do
+            curl -fsSL 'https://purge.jsdelivr.net/gh/jingzhaohui/clash-sub@main/clash.yaml' || true
+            sleep 10
+            GOT=$(curl -fsSL --max-time 30 'https://fastly.jsdelivr.net/gh/jingzhaohui/clash-sub@main/clash.yaml' | sha256sum | cut -d' ' -f1) || { echo "attempt $i: fetch failed"; continue; }
+            if [ "$GOT" = "$EXPECTED" ]; then echo "CDN updated on attempt $i"; exit 0; fi
+            echo "attempt $i: CDN stale"
+          done
+          echo "::warning::jsDelivr still stale after 6 attempts"
