@@ -1,6 +1,6 @@
 # ============================================================
 # 由订阅合并器自动生成，请勿手动编辑本文件
-# 生成时间: 2026-12-05T03:11:54.655Z
+# 生成时间: 2026-12-05T03:25:53.434Z
 # 订阅状态（失效订阅已自动剔除）：
 #   [A] 主订阅 gzi8998: 正常 | 22 节点 | 有效
 #   [B] 茶艺云 50G 体验: 正常 | 45 节点 | 到期 2026-12-28
@@ -122,6 +122,7 @@ proxies:
     obfs-password: "OTA2ZjRiOGQ5MWYxNmQyZA=="
   - name: "[A] 🇺🇸美国-04"
     type: "vless"
+    encryption: "none"
     server: "us-los01.xn--9kqp42aims.top"
     port: 443
     uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
@@ -153,6 +154,7 @@ proxies:
     password: "5156b999-b946-4d6f-a17f-91df2d1101dc"
   - name: "[A] 🇸🇬新加坡-03"
     type: "vless"
+    encryption: "none"
     server: "sg.xn--9kqp42aims.top"
     port: 443
     uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
@@ -168,6 +170,7 @@ proxies:
       support-x25519mlkem768: true
   - name: "[A] 🇭🇰香港-01"
     type: "vless"
+    encryption: "none"
     server: "tw-01.xn--9kqp42aims.top"
     port: 443
     uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
@@ -233,6 +236,7 @@ proxies:
     obfs-password: "OTA2ZjRiOGQ5MWYxNmQyZA=="
   - name: "[A] 🇯🇵日本-02"
     type: "vless"
+    encryption: "none"
     server: "jpyh.xn--9kqp42aims.top"
     port: 443
     uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
@@ -248,6 +252,7 @@ proxies:
       support-x25519mlkem768: true
   - name: "[A] 🇯🇵日本-04"
     type: "vless"
+    encryption: "none"
     server: "jpsb01.xn--9kqp42aims.top"
     port: 443
     uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
@@ -263,6 +268,7 @@ proxies:
       support-x25519mlkem768: true
   - name: "[A] 🇯🇵日本-05"
     type: "vless"
+    encryption: "none"
     server: "jpsb02.xn--9kqp42aims.top"
     port: 443
     uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
@@ -278,6 +284,7 @@ proxies:
       support-x25519mlkem768: true
   - name: "[A] 🇯🇵日本-06"
     type: "vless"
+    encryption: "none"
     server: "jpsb03.xn--9kqp42aims.top"
     port: 443
     uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
@@ -786,8 +793,7 @@ proxies:
     cipher: "auto"
     udp: true
     flow: "xtls-rprx-vision"
-    encryption: "null"
-    tls: true
+    encryption: "none"    tls: true
     skip-cert-verify: false
     servername: "tabelog.com"
     reality-opts:
@@ -840,8 +846,7 @@ proxies:
     cipher: "auto"
     udp: true
     flow: "xtls-rprx-vision"
-    encryption: "null"
-    tls: true
+    encryption: "none"    tls: true
     skip-cert-verify: false
     servername: "www.smbc.co.jp"
     reality-opts:
@@ -858,8 +863,7 @@ proxies:
     cipher: "auto"
     udp: true
     flow: "xtls-rprx-vision"
-    encryption: "null"
-    tls: true
+    encryption: "none"    tls: true
     skip-cert-verify: false
     servername: "www.zoom.us"
     reality-opts:
