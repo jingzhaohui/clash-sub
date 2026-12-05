@@ -21,6 +21,48 @@ jobs:
           [ "$N" -lt 30 ] && exit 1
           mv new.yaml clash.yaml
           echo "Fetched $N nodes"
+      - name: Normalize VLESS encryption for iOS
+        run: |
+          python3 - <<'PY'
+          import re
+          p = 'clash.yaml'
+          lines = open(p, encoding='utf-8').readlines()
+          NODE = re.compile(r'^  - name:')
+          TOP = re.compile(r'^\S')
+          VLESS = re.compile(r'^\s+type:\s*"?vless"?\s*$')
+          ENC = re.compile(r'^(\s+encryption:\s*)"?null"?\s*$')
+          TYPE = re.compile(r'^(\s+)type:')
+          out, i, n = [], 0, len(lines)
+          while i < n:
+              line = lines[i]
+              if not NODE.match(line):
+                  out.append(line); i += 1; continue
+              j = i + 1
+              while j < n and not NODE.match(lines[j]) and not TOP.match(lines[j]):
+                  j += 1
+              block = lines[i:j]
+              if any(VLESS.match(b) for b in block):
+                  nb, has = [], False
+                  for b in block:
+                      if re.match(r'^\s+encryption:', b):
+                          has = True
+                          b = ENC.sub(r'\1"none"', b)
+                      nb.append(b)
+                  if not has:
+                      for k, b in enumerate(nb):
+                          m = TYPE.match(b)
+                          if m:
+                              nb.insert(k+1, f'{m.group(1)}encryption: "none"\n')
+                              break
+                  out.extend(nb)
+              else:
+                  out.extend(block)
+              i = j
+          open(p, 'w', encoding='utf-8').writelines(out)
+          print('normalized vless encryption')
+          PY
+          grep -c 'encryption: "none"' clash.yaml
+          ! grep -q 'encryption: "null"' clash.yaml || exit 1
       - name: Commit
         run: |
           git config user.name 'bot'
