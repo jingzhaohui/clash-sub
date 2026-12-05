@@ -1,6 +1,6 @@
 # ============================================================
 # 由订阅合并器自动生成，请勿手动编辑本文件
-# 生成时间: 2026-12-05T03:25:53.434Z
+# 生成时间: 2026-12-05T03:31:21.731Z
 # 订阅状态（失效订阅已自动剔除）：
 #   [A] 主订阅 gzi8998: 正常 | 22 节点 | 有效
 #   [B] 茶艺云 50G 体验: 正常 | 45 节点 | 到期 2026-12-28
@@ -793,7 +793,8 @@ proxies:
     cipher: "auto"
     udp: true
     flow: "xtls-rprx-vision"
-    encryption: "none"    tls: true
+    encryption: "none"
+    tls: true
     skip-cert-verify: false
     servername: "tabelog.com"
     reality-opts:
@@ -846,7 +847,8 @@ proxies:
     cipher: "auto"
     udp: true
     flow: "xtls-rprx-vision"
-    encryption: "none"    tls: true
+    encryption: "none"
+    tls: true
     skip-cert-verify: false
     servername: "www.smbc.co.jp"
     reality-opts:
@@ -863,7 +865,8 @@ proxies:
     cipher: "auto"
     udp: true
     flow: "xtls-rprx-vision"
-    encryption: "none"    tls: true
+    encryption: "none"
+    tls: true
     skip-cert-verify: false
     servername: "www.zoom.us"
     reality-opts:
