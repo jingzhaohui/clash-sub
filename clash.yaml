@@ -1,9 +1,9 @@
 # ============================================================
 # 由订阅合并器自动生成，请勿手动编辑本文件
-# 生成时间: 2026-12-05T03:36:52.006Z
+# 生成时间: 2026-12-05T14:45:34.051Z
 # 订阅状态（失效订阅已自动剔除）：
-#   [A] 主订阅 gzi8998: 正常 | 22 节点 | 有效
-#   [B] 茶艺云 50G 体验: 正常 | 45 节点 | 到期 2026-12-28
+#   [A] 主订阅 gzi8998: 正常 | 23 节点 | 有效
+#   [B] 茶艺云 50G 体验: 获取失败（已剔除） | 0 节点 | HTTP 403
 #   [C] 签到订阅 65.49.230.7: 正常 | 40 节点 | 实时拉取失败，用内置快照(HTTP 403)
 # ============================================================
 mode: rule
@@ -38,16 +38,118 @@ dns:
       - https://223.5.5.5/dns-query
 geodata-mode: true
 proxies:
-  - name: "[A] 🇯🇵日本樱花"
-    server: "jpyh2.xn--9kqp42aims.top"
-    port: 20832
+  - name: "[A] 🇯🇵日本AWS一号"
+    type: "vless"
+    server: "aws-jp.nekocloud.pw"
+    port: 54321
+    uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "ios"
+    servername: "download-porter.hoyoverse.com"
+    reality-opts:
+      public-key: "lUAIL2pckjRfQk11ttEJM4GWPp_h5VZK_c95eGxcBgs"
+      short-id: "28b45d31"
+      support-x25519mlkem768: true
+    encryption: "none"
+  - name: "[A] 🇯🇵日本AWS二号"
+    type: "vless"
+    server: "aws-jp.nekocloud.pw"
+    port: 54321
+    uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "ios"
+    servername: "download-porter.hoyoverse.com"
+    reality-opts:
+      public-key: "lUAIL2pckjRfQk11ttEJM4GWPp_h5VZK_c95eGxcBgs"
+      short-id: "28b45d31"
+      support-x25519mlkem768: true
+    encryption: "none"
+  - name: "[A] 🇯🇵日本AWS三号"
+    type: "vless"
+    server: "aws-hk.nekocloud.pw"
+    port: 54321
+    uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "ios"
+    servername: "download-porter.hoyoverse.com"
+    reality-opts:
+      public-key: "lUAIL2pckjRfQk11ttEJM4GWPp_h5VZK_c95eGxcBgs"
+      short-id: "28b45d31"
+      support-x25519mlkem768: true
+    encryption: "none"
+  - name: "[A] 🇯🇵日本AWS四号"
+    type: "vless"
+    server: "aws-hk.nekocloud.pw"
+    port: 54321
+    uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "ios"
+    servername: "download-porter.hoyoverse.com"
+    reality-opts:
+      public-key: "lUAIL2pckjRfQk11ttEJM4GWPp_h5VZK_c95eGxcBgs"
+      short-id: "28b45d31"
+      support-x25519mlkem768: true
+    encryption: "none"
+  - name: "[A] 🇺🇸美国-01"
+    type: "vless"
+    server: "us-los01.xn--9kqp42aims.top"
+    port: 443
+    uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "ios"
+    servername: "osxapps.itunes.apple.com"
+    reality-opts:
+      public-key: "9mfxvcR173nJaVn3uQ7KJznCYnY4nWKW8hNueQ7ItQM"
+      short-id: "e6a9650d"
+      support-x25519mlkem768: true
+    encryption: "none"
+  - name: "[A] 🇺🇸美国-02"
+    server: "us-los01.xn--9kqp42aims.top"
+    port: 20000
+    ports: "20000-55000"
+    mport: "20000-55000"
     udp: true
     skip-cert-verify: false
-    sni: "jpyh2.xn--9kqp42aims.top"
+    sni: "us-los01.xn--9kqp42aims.top"
     type: "hysteria2"
     password: "5156b999-b946-4d6f-a17f-91df2d1101dc"
     obfs: "salamander"
     obfs-password: "OTA2ZjRiOGQ5MWYxNmQyZA=="
+  - name: "[A] 🇺🇸美国-03"
+    server: "us-los02.xn--9kqp42aims.top"
+    port: 20000
+    ports: "20000-55000"
+    mport: "20000-55000"
+    udp: true
+    skip-cert-verify: false
+    sni: "us-los02.xn--9kqp42aims.top"
+    type: "hysteria2"
+    password: "5156b999-b946-4d6f-a17f-91df2d1101dc"
+  - name: "[A] 🇺🇸美国-04"
+    server: "us-los02.xn--9kqp42aims.top"
+    port: 20000
+    ports: "20000-55000"
+    mport: "20000-55000"
+    udp: true
+    skip-cert-verify: false
+    sni: "us-los02.xn--9kqp42aims.top"
+    type: "hysteria2"
+    password: "5156b999-b946-4d6f-a17f-91df2d1101dc"
   - name: "[A] 🇰🇷韩国-03 | 家宽 | x2"
     server: "kr-01.xn--9kqp42aims.top"
     port: 65503
@@ -88,73 +190,8 @@ proxies:
     password: "5156b999-b946-4d6f-a17f-91df2d1101dc"
     obfs: "salamander"
     obfs-password: "OTA2ZjRiOGQ5MWYxNmQyZA=="
-  - name: "[A] 🇺🇸美国-01"
-    server: "us-los02.xn--9kqp42aims.top"
-    port: 20000
-    ports: "20000-55000"
-    mport: "20000-55000"
-    udp: true
-    skip-cert-verify: false
-    sni: "us-los02.xn--9kqp42aims.top"
-    type: "hysteria2"
-    password: "5156b999-b946-4d6f-a17f-91df2d1101dc"
-  - name: "[A] 🇺🇸美国-02"
-    server: "us-los02.xn--9kqp42aims.top"
-    port: 20000
-    ports: "20000-55000"
-    mport: "20000-55000"
-    udp: true
-    skip-cert-verify: false
-    sni: "us-los02.xn--9kqp42aims.top"
-    type: "hysteria2"
-    password: "5156b999-b946-4d6f-a17f-91df2d1101dc"
-  - name: "[A] 🇺🇸美国-03"
-    server: "us-los01.xn--9kqp42aims.top"
-    port: 20000
-    ports: "20000-55000"
-    mport: "20000-55000"
-    udp: true
-    skip-cert-verify: false
-    sni: "us-los01.xn--9kqp42aims.top"
-    type: "hysteria2"
-    password: "5156b999-b946-4d6f-a17f-91df2d1101dc"
-    obfs: "salamander"
-    obfs-password: "OTA2ZjRiOGQ5MWYxNmQyZA=="
-  - name: "[A] 🇺🇸美国-04"
-    type: "vless"
-    encryption: "none"
-    server: "us-los01.xn--9kqp42aims.top"
-    port: 443
-    uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
-    udp: true
-    flow: "xtls-rprx-vision"
-    tls: true
-    skip-cert-verify: false
-    client-fingerprint: "ios"
-    servername: "osxapps.itunes.apple.com"
-    reality-opts:
-      public-key: "9mfxvcR173nJaVn3uQ7KJznCYnY4nWKW8hNueQ7ItQM"
-      short-id: "e6a9650d"
-      support-x25519mlkem768: true
   - name: "[A] 🇸🇬新加坡-01"
-    server: "sg-gcp-01.xn--9kqp42aims.top"
-    port: 65502
-    udp: true
-    skip-cert-verify: false
-    sni: "sg-gcp-01.xn--9kqp42aims.top"
-    type: "hysteria2"
-    password: "5156b999-b946-4d6f-a17f-91df2d1101dc"
-  - name: "[A] 🇸🇬新加坡-02"
-    server: "sg-gcp-01.xn--9kqp42aims.top"
-    port: 65502
-    udp: true
-    skip-cert-verify: false
-    sni: "sg-gcp-01.xn--9kqp42aims.top"
-    type: "hysteria2"
-    password: "5156b999-b946-4d6f-a17f-91df2d1101dc"
-  - name: "[A] 🇸🇬新加坡-03"
     type: "vless"
-    encryption: "none"
     server: "sg.xn--9kqp42aims.top"
     port: 443
     uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
@@ -168,9 +205,25 @@ proxies:
       public-key: "SYqVSNCIJxnWB0UTc7cmw3b-4Visf8iIqgurOP8U8ks"
       short-id: "c6bf414b"
       support-x25519mlkem768: true
+    encryption: "none"
+  - name: "[A] 🇸🇬新加坡-03"
+    server: "sg-gcp-01.xn--9kqp42aims.top"
+    port: 65502
+    udp: true
+    skip-cert-verify: false
+    sni: "sg-gcp-01.xn--9kqp42aims.top"
+    type: "hysteria2"
+    password: "5156b999-b946-4d6f-a17f-91df2d1101dc"
+  - name: "[A] 🇸🇬新加坡-04"
+    server: "sg-gcp-01.xn--9kqp42aims.top"
+    port: 65502
+    udp: true
+    skip-cert-verify: false
+    sni: "sg-gcp-01.xn--9kqp42aims.top"
+    type: "hysteria2"
+    password: "5156b999-b946-4d6f-a17f-91df2d1101dc"
   - name: "[A] 🇭🇰香港-01"
     type: "vless"
-    encryption: "none"
     server: "tw-01.xn--9kqp42aims.top"
     port: 443
     uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
@@ -184,6 +237,7 @@ proxies:
       public-key: "XrODOYZjTFswxg8U00KYvhTf4WxwvDeTlBC1IThs61g"
       short-id: "9d16ae58"
       support-x25519mlkem768: true
+    encryption: "none"
   - name: "[A] 🇭🇰香港-03"
     server: "tw-01.xn--9kqp42aims.top"
     port: 65504
@@ -195,48 +249,27 @@ proxies:
     obfs: "salamander"
     obfs-password: "OTA2ZjRiOGQ5MWYxNmQyZA=="
   - name: "[A] 🇭🇰香港-04"
-    server: "tw-01.xn--9kqp42aims.top"
-    port: 65504
-    udp: true
-    skip-cert-verify: false
-    sni: "hk-ak-mobile.xn--9kqp42aims.top"
-    type: "hysteria2"
-    password: "5156b999-b946-4d6f-a17f-91df2d1101dc"
-    obfs: "salamander"
-    obfs-password: "OTA2ZjRiOGQ5MWYxNmQyZA=="
-  - name: "[A] 🇭🇰香港-05"
     server: "hkbn-1.ddns-go.de"
     port: 20140
     udp: true
     skip-cert-verify: false
     sni: "hk-ak-mobile.xn--9kqp42aims.top"
-    type: "hysteria2"
-    password: "5156b999-b946-4d6f-a17f-91df2d1101dc"
-    obfs: "salamander"
-    obfs-password: "OTA2ZjRiOGQ5MWYxNmQyZA=="
-  - name: "[A] 🇭🇰香港-06"
-    server: "hkbn-1.ddns-go.de"
-    port: 20140
-    udp: true
-    skip-cert-verify: false
-    sni: "hk-ak-mobile.xn--9kqp42aims.top"
-    type: "hysteria2"
-    password: "5156b999-b946-4d6f-a17f-91df2d1101dc"
-    obfs: "salamander"
-    obfs-password: "OTA2ZjRiOGQ5MWYxNmQyZA=="
-  - name: "[A] 🇯🇵日本-01 | x2"
-    server: "kr-01.xn--9kqp42aims.top"
-    port: 65502
-    udp: true
-    skip-cert-verify: false
-    sni: "jp.xn--9kqp42aims.top"
     type: "hysteria2"
     password: "5156b999-b946-4d6f-a17f-91df2d1101dc"
     obfs: "salamander"
     obfs-password: "OTA2ZjRiOGQ5MWYxNmQyZA=="
   - name: "[A] 🇯🇵日本-02"
+    server: "jpyh2.xn--9kqp42aims.top"
+    port: 20832
+    udp: true
+    skip-cert-verify: false
+    sni: "jpyh2.xn--9kqp42aims.top"
+    type: "hysteria2"
+    password: "5156b999-b946-4d6f-a17f-91df2d1101dc"
+    obfs: "salamander"
+    obfs-password: "OTA2ZjRiOGQ5MWYxNmQyZA=="
+  - name: "[A] 🇯🇵日本-03"
     type: "vless"
-    encryption: "none"
     server: "jpyh.xn--9kqp42aims.top"
     port: 443
     uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
@@ -250,9 +283,9 @@ proxies:
       public-key: "uc_mt2IE0YHEgjuvnk5oXULspX5ferp6TZm3Lsj4F2E"
       short-id: "3bf992dc"
       support-x25519mlkem768: true
+    encryption: "none"
   - name: "[A] 🇯🇵日本-04"
     type: "vless"
-    encryption: "none"
     server: "jpsb01.xn--9kqp42aims.top"
     port: 443
     uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
@@ -266,9 +299,9 @@ proxies:
       public-key: "31eALXuX1vjl8-4MDwAyrpuZx1wrTr_qBA1gG15IkE8"
       short-id: "7f2940ff"
       support-x25519mlkem768: true
+    encryption: "none"
   - name: "[A] 🇯🇵日本-05"
     type: "vless"
-    encryption: "none"
     server: "jpsb02.xn--9kqp42aims.top"
     port: 443
     uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
@@ -282,9 +315,9 @@ proxies:
       public-key: "T9pcrWuHZSRwYA0X4-doaLelgexCT8UEslkbQXEKaXc"
       short-id: "d92e6172"
       support-x25519mlkem768: true
+    encryption: "none"
   - name: "[A] 🇯🇵日本-06"
     type: "vless"
-    encryption: "none"
     server: "jpsb03.xn--9kqp42aims.top"
     port: 443
     uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
@@ -298,816 +331,7 @@ proxies:
       public-key: "nxRLsmUNVvP8Vzmt19f_w1PeJ-9_iG_pHecDWxW8DxU"
       short-id: "60eebf51"
       support-x25519mlkem768: true
-  - name: "[B] 🇭🇰HK-香港01"
-    type: "vless"
-    server: "hp.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
     encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.hkbea.com"
-    reality-opts:
-      public-key: "vvCSGfEaZ0eBFTb-QK3xGIZU1ia2oBJSbfwSP947EUo"
-      short-id: "c616738756ac"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇭🇰HK-香港02"
-    type: "vless"
-    server: "helek.cpminig.com"
-    port: 65478
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.hkust.edu.hk"
-    reality-opts:
-      public-key: "7nob_Asl6aJ25npEotRH0QaWtjtEhLw5BIwz5JCjiDc"
-      short-id: "4779af799d"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇭🇰HK-香港03"
-    type: "vless"
-    server: "chongshifei.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.clp.com.hk"
-    reality-opts:
-      public-key: "WCfaLWmrpEz4DGYsaRUdQ-7xn-kG1wBD9JYUHjpoaxc"
-      short-id: "2aa0f8398c9c553e"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇭🇰HKG-香港01"
-    type: "vless"
-    server: "hp.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.mtr.com.hk"
-    reality-opts:
-      public-key: "WgZw1P5SO-iVk6PHA3HTvaDFR_LqOgsFs0wTslha0Cs"
-      short-id: "71211ae0"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇭🇰HKG-香港02"
-    type: "vless"
-    server: "helek.cpminig.com"
-    port: 30995
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.hkjc.com"
-    reality-opts:
-      public-key: "Wu40Gmo2wu8HJlYWBp-ZtFY9-_Ae4cpcKqGOtEpJkTM"
-      short-id: "4b5ee0b273db"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇭🇰HKG-香港03"
-    type: "vless"
-    server: "chongshifei.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.hkex.com.hk"
-    reality-opts:
-      public-key: "xh_D3hEMdpw9j_DrUEdOGd2jW7m8j2Y5NrD_4C_iJxw"
-      short-id: "b32324b18205"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇲🇴MFM-澳门01"
-    type: "vless"
-    server: "hp.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.apple.com"
-    reality-opts:
-      public-key: "b0TDWhxnBZIjjv73j1MWmbdzHB-93HLHvOZ1BeNRCFs"
-      short-id: "fb6f1ba0"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇲🇴MFM-澳门02"
-    type: "vless"
-    server: "helek.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.cathaypacific.com"
-    reality-opts:
-      public-key: "F4pIGAWBz4lawjIJou-9ePk35aTDwBvcr82_V168biU"
-      short-id: "8a6604cf1fc4"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇲🇴MFM-澳门03"
-    type: "vless"
-    server: "chongshifei.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.venetianmacao.com"
-    reality-opts:
-      public-key: "INcpi-jMJjdEfLzD8sRuAS1BkeEnk2-bh1zpux4sPXE"
-      short-id: "60a6ce4607a7f2ce"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇹🇼TWN-台湾01"
-    type: "vless"
-    server: "hp.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.pts.org.tw"
-    reality-opts:
-      public-key: "v5Sy2Fkl0If1zrxGtwlPb5u8jQ3tzaI1HXhqsu0_8zs"
-      short-id: "655bfcf5"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇹🇼TWN-台湾02"
-    type: "vless"
-    server: "helek.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.cht.com.tw"
-    reality-opts:
-      public-key: "N65Hex5eAbmuBv1CznsU7oCOWiMi5c8tKzE1NyKsqWo"
-      short-id: "598330c1aad7"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇹🇼TWN-台湾03"
-    type: "vless"
-    server: "chongshifei.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.tsmc.com"
-    reality-opts:
-      public-key: "ALOyx-h88SpAkxtHAggEfHUr1XRaX38HfWmaCz7Ipzc"
-      short-id: "6569138a3ac87a88"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇹🇭BBK-泰国01"
-    type: "vless"
-    server: "hp.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.bangkokbank.com"
-    reality-opts:
-      public-key: "gfTZ9W18EWRLV_zgQveepuTjVjk8FKkOVAHXPT_l900"
-      short-id: "ac8aea6fb190bf"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇹🇭BBK-泰国02"
-    type: "vless"
-    server: "helek.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.mastercard.com"
-    reality-opts:
-      public-key: "sub-CgbAZOQNOEAYa9eivFYHMorainYv7rFWYERDKCk"
-      short-id: "a36176f8e5"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇹🇭BBK-泰国03"
-    type: "vless"
-    server: "chongshifei.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.kasikornbank.com"
-    reality-opts:
-      public-key: "fFjDCruwsdPzvg-7qfLm2YXTyRBHxjKnQPi5cpfBlUA"
-      short-id: "14751e1cad2250e9"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇸🇬SGP-新加坡01"
-    type: "vless"
-    server: "hp.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.capitaland.com"
-    reality-opts:
-      public-key: "h1jWhsm2Al9VfysHzANx3rIZ9pwxARlrs5xSAkRl4yA"
-      short-id: "c062c867"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇸🇬SGP-新加坡02"
-    type: "vless"
-    server: "helek.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.shopify.com"
-    reality-opts:
-      public-key: "YLDyrfGnqX0P2tGqZXtESkjk1FJ9g7zf9I1mO5cZ6x8"
-      short-id: "a9ce32fc9659"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇸🇬SGP-新加坡03"
-    type: "vless"
-    server: "chongshifei.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.dbs.com"
-    reality-opts:
-      public-key: "EKJdiiNJmQvahGXyL6z8X3qXKEwrMClgb_Gmq0H8syI"
-      short-id: "1a94f0a50b"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇸🇬SIN-新加坡01"
-    type: "vless"
-    server: "hp.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.ocbc.com"
-    reality-opts:
-      public-key: "l4J0IIMPVhEhH3YPea9YC4Ifi01a9ZpH8I1a0DQy7W0"
-      short-id: "858a1b95"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇸🇬SIN-新加坡02"
-    type: "vless"
-    server: "helek.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.airbnb.com"
-    reality-opts:
-      public-key: "5zjWAmhFM5hIEDBR3Bo4tszzxPtK8OhhC4CAzUmHATE"
-      short-id: "6e3dce7eaf9540"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇸🇬SIN-新加坡03"
-    type: "vless"
-    server: "chongshifei.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.singtel.com"
-    reality-opts:
-      public-key: "_FWajILyBmp1YxXzhfsYzuPAI3SJcJW4znG3nACVRHo"
-      short-id: "38d163b13369"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇲🇾KUL-马来西亚01"
-    type: "vless"
-    server: "hp.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.petronas.com"
-    reality-opts:
-      public-key: "eeyHbwSCTtXn78dVct8TO9juEq4ym5x4O1x9M5YasGo"
-      short-id: "c41d8e72"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇲🇾KUL-马来西亚02"
-    type: "vless"
-    server: "helek.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.airasia.com"
-    reality-opts:
-      public-key: "wbjPrOxlEO8R_27h_QSFGWuQ2YSLiQKnGFXpnXM1HlY"
-      short-id: "63514afdc665"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇲🇾KUL-马来西亚03"
-    type: "vless"
-    server: "chongshifei.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.maxis.com.my"
-    reality-opts:
-      public-key: "Wrd-edFwy_loFz3HohP24bbff-V-jxbayYt82tzprk8"
-      short-id: "5d9ed463"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇻🇳HAN-越南01"
-    type: "vless"
-    server: "hp.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.vietcombank.com.vn"
-    reality-opts:
-      public-key: "1OcWuwCUQipttR-K5KIMntb54Nay2bC11Km-hcc-zDI"
-      short-id: "4efadf553540dc"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇻🇳HAN-越南02"
-    type: "vless"
-    server: "helek.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.vietnamairlines.com"
-    reality-opts:
-      public-key: "2qB1bcFU-rEBMEE_cHoFLrcf3aqfBRFliaRy6IUbny4"
-      short-id: "cdc0e7afb0"
-    client-fingerprint: "safari"
-    network: "tcp"
-  - name: "[B] 🇻🇳HAN-越南03"
-    type: "vless"
-    server: "chongshifei.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.viettel.com.vn"
-    reality-opts:
-      public-key: "RiEfCp2R7ONmTBra-OV5ipNWvMxR6xsU2ajn1iwwMA0"
-      short-id: "7076ab5bed"
-    client-fingerprint: "ios"
-    network: "tcp"
-  - name: "[B] 🇯🇵JPN-日本01"
-    type: "vless"
-    server: "hp.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "tabelog.com"
-    reality-opts:
-      public-key: "J1YtdN_V7quaCukW2IpsqL-HEadMjRCZnVcRRmXwXE8"
-      short-id: "71b221e1"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇯🇵JPN-日本02"
-    type: "vless"
-    server: "helek.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.sony.com"
-    reality-opts:
-      public-key: "voPVydXMgcxYKvOP-ceySD_AakZk0VY6XWR-XOAOMCA"
-      short-id: "cde8acd3cdc4"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇯🇵JPN-日本03"
-    type: "vless"
-    server: "chongshifei.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.honda.co.jp"
-    reality-opts:
-      public-key: "C7QnhL4LjOu6-2PB67zpRt6ma-biCdkpwidiSPHD8x0"
-      short-id: "ecaa1c856e"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇯🇵TYO-日本01"
-    type: "vless"
-    server: "hp.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.smbc.co.jp"
-    reality-opts:
-      public-key: "Nn862t95L68tEiyEq0YUMwV8y0Mmsbd4gc_r_Ooi3yM"
-      short-id: "024517d7e3a68d"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇯🇵TYO-日本02"
-    type: "vless"
-    server: "helek.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.zoom.us"
-    reality-opts:
-      public-key: "k811vc1OSV_r-HRv8iI5rqqJWvvhLUyOUuPCgwhyQXU"
-      short-id: "8de69e499a1846"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇯🇵TYO-日本03"
-    type: "vless"
-    server: "chongshifei.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.ntt.com"
-    reality-opts:
-      public-key: "FR308ekI3F2oY6IUuBZuTAv7D60W0SyjjGVr46lELCs"
-      short-id: "b9ae378c1a5985"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇰🇷GMP-韩国01"
-    type: "vless"
-    server: "hp.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.korea.ac.kr"
-    reality-opts:
-      public-key: "bc0ZhIFfkvpz2jkVTSTHQCdmsYEmoqQLF946zUXhvhQ"
-      short-id: "a83e9c41"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇰🇷GMP-韩国02"
-    type: "vless"
-    server: "helek.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.atlassian.com"
-    reality-opts:
-      public-key: "x9TFUVq8zt_FxEwSI9u5T9UrW8wVoqGw_Zj7g1_qMGA"
-      short-id: "141038398763"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇰🇷GMP-韩国03"
-    type: "vless"
-    server: "chongshifei.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.samsung.com"
-    reality-opts:
-      public-key: "gtHq_wT8No9qHZ71iFys1XRAe8naXMlV30tPXNrR8E4"
-      short-id: "8fac5179bc"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇺🇸USA-美国01"
-    type: "vless"
-    server: "hp.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.jhu.edu"
-    reality-opts:
-      public-key: "iAsYIaXyV0CWCAtMhUQ_-jF8dOMv50wmg6iQveF7-yo"
-      short-id: "68ec83aa"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇺🇸USA-美国02"
-    type: "vless"
-    server: "helek.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.harvard.edu"
-    reality-opts:
-      public-key: "ON24VoqG49AadR8pQpHO9A3F-00KWv1Wvz1fc2zfy0U"
-      short-id: "da8c1f44b84d"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇺🇸USA-美国03"
-    type: "vless"
-    server: "chongshifei.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.columbia.edu"
-    reality-opts:
-      public-key: "4OAuXiyCug4UW4hxyhzFL1CW1CSoIDkYQcCkw8Tm4Vk"
-      short-id: "78422bc0f65d9f"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇺🇸LAX-美国01"
-    type: "vless"
-    server: "hp.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.princeton.edu"
-    reality-opts:
-      public-key: "XUOlzYRBLkrpDxKG3ieXVH0ODFbAYCm2HH1GMotZqSs"
-      short-id: "c1cae23575"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇺🇸LAX-美国02"
-    type: "vless"
-    server: "helek.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.tesla.com"
-    reality-opts:
-      public-key: "NOsRAigeDPmS1IiEp82ZPpP2NQsHcn5l-BaJBxy2WG0"
-      short-id: "0aab13a857"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇺🇸LAX-美国03"
-    type: "vless"
-    server: "chongshifei.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.caltech.edu"
-    reality-opts:
-      public-key: "ZUn4Ws5F8JR2ORw73fj2r31lyM7GyUgEsqBvYDpXBUQ"
-      short-id: "fb809eaaa2"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇬🇧GBR-英国01"
-    type: "vless"
-    server: "hp.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.ox.ac.uk"
-    reality-opts:
-      public-key: "Rup6Tfjpm4KJEdSlwbwR6R_laup8uLzcb2WHINSWZEQ"
-      short-id: "d48f2a91"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇬🇧GBR-英国02"
-    type: "vless"
-    server: "helek.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.tesco.com"
-    reality-opts:
-      public-key: "aKNlQliQd-R5gmwEbkwU3upxw6yF8S5bqVOrkMjTVgU"
-      short-id: "9c87566c1150"
-    client-fingerprint: "chrome"
-    network: "tcp"
-  - name: "[B] 🇬🇧GBR-英国03"
-    type: "vless"
-    server: "chongshifei.cpminig.com"
-    port: 443
-    uuid: "725704a8-9fac-4151-9457-54aa81791643"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    flow: "xtls-rprx-vision"
-    encryption: "none"
-    tls: true
-    skip-cert-verify: false
-    servername: "www.imperial.ac.uk"
-    reality-opts:
-      public-key: "OwilV3bTGsu8BCAro4IHO2hH8XQGzN55rZ8ZsL7ErEA"
-      short-id: "3cefafcd2390"
-    client-fingerprint: "chrome"
-    network: "tcp"
   - name: "[C] 日本-东京-B3-36"
     type: "vless"
     server: "74.82.223.97"
@@ -1225,162 +449,74 @@ proxy-groups:
   - name: "🚀 自动优选"
     type: "url-test"
     proxies:
-      - "[A] 🇯🇵日本樱花"
-      - "[A] 🇰🇷韩国-03 | 家宽 | x2"
-      - "[A] 🇰🇷韩国-04 | 家宽 | x2"
-      - "[A] 🇨🇳台湾-01"
-      - "[A] 🇨🇳台湾-02"
-      - "[A] 🇺🇸美国-01"
-      - "[A] 🇺🇸美国-02"
-      - "[A] 🇺🇸美国-03"
-      - "[A] 🇺🇸美国-04"
-      - "[A] 🇸🇬新加坡-01"
-      - "[A] 🇸🇬新加坡-02"
-      - "[A] 🇸🇬新加坡-03"
-      - "[A] 🇭🇰香港-01"
-      - "[A] 🇭🇰香港-03"
-      - "[A] 🇭🇰香港-04"
-      - "[A] 🇭🇰香港-05"
-      - "[A] 🇭🇰香港-06"
-      - "[A] 🇯🇵日本-01 | x2"
-      - "[A] 🇯🇵日本-02"
-      - "[A] 🇯🇵日本-04"
-      - "[A] 🇯🇵日本-05"
-      - "[A] 🇯🇵日本-06"
-      - "[B] 🇭🇰HK-香港01"
-      - "[B] 🇭🇰HK-香港02"
-      - "[B] 🇭🇰HK-香港03"
-      - "[B] 🇭🇰HKG-香港01"
-      - "[B] 🇭🇰HKG-香港02"
-      - "[B] 🇭🇰HKG-香港03"
-      - "[B] 🇲🇴MFM-澳门01"
-      - "[B] 🇲🇴MFM-澳门02"
-      - "[B] 🇲🇴MFM-澳门03"
-      - "[B] 🇹🇼TWN-台湾01"
-      - "[B] 🇹🇼TWN-台湾02"
-      - "[B] 🇹🇼TWN-台湾03"
-      - "[B] 🇹🇭BBK-泰国01"
-      - "[B] 🇹🇭BBK-泰国02"
-      - "[B] 🇹🇭BBK-泰国03"
-      - "[B] 🇸🇬SGP-新加坡01"
-      - "[B] 🇸🇬SGP-新加坡02"
-      - "[B] 🇸🇬SGP-新加坡03"
-      - "[B] 🇸🇬SIN-新加坡01"
-      - "[B] 🇸🇬SIN-新加坡02"
-      - "[B] 🇸🇬SIN-新加坡03"
-      - "[B] 🇲🇾KUL-马来西亚01"
-      - "[B] 🇲🇾KUL-马来西亚02"
-      - "[B] 🇲🇾KUL-马来西亚03"
-      - "[B] 🇻🇳HAN-越南01"
-      - "[B] 🇻🇳HAN-越南02"
-      - "[B] 🇻🇳HAN-越南03"
-      - "[B] 🇯🇵JPN-日本01"
-      - "[B] 🇯🇵JPN-日本02"
-      - "[B] 🇯🇵JPN-日本03"
-      - "[B] 🇯🇵TYO-日本01"
-      - "[B] 🇯🇵TYO-日本02"
-      - "[B] 🇯🇵TYO-日本03"
-      - "[B] 🇰🇷GMP-韩国01"
-      - "[B] 🇰🇷GMP-韩国02"
-      - "[B] 🇰🇷GMP-韩国03"
-      - "[B] 🇺🇸USA-美国01"
-      - "[B] 🇺🇸USA-美国02"
-      - "[B] 🇺🇸USA-美国03"
-      - "[B] 🇺🇸LAX-美国01"
-      - "[B] 🇺🇸LAX-美国02"
-      - "[B] 🇺🇸LAX-美国03"
-      - "[B] 🇬🇧GBR-英国01"
-      - "[B] 🇬🇧GBR-英国02"
-      - "[B] 🇬🇧GBR-英国03"
-      - "[C] 日本-东京-B3-36"
-      - "[C] 日本-东京-H2-186"
-      - "[C] 香港-H1-241"
-      - "[C] 香港-Y2-61"
-      - "[C] 美国-洛杉矶-B3-31"
-      - "[C] 加拿大-温哥华-B3-06"
-      - "[C] 荷兰-阿姆斯特丹-B3-16"
-      - "[C] 美国-洛杉矶-B1-26"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
     url: "https://speed.cloudflare.com/__down?bytes=262144"
     interval: 900
     tolerance: 250
   - name: "♻️ 故障转移"
     type: "fallback"
     proxies:
-      - "[A] 🇯🇵日本樱花"
-      - "[A] 🇰🇷韩国-03 | 家宽 | x2"
-      - "[A] 🇰🇷韩国-04 | 家宽 | x2"
-      - "[A] 🇨🇳台湾-01"
-      - "[A] 🇨🇳台湾-02"
-      - "[A] 🇺🇸美国-01"
-      - "[A] 🇺🇸美国-02"
-      - "[A] 🇺🇸美国-03"
-      - "[A] 🇺🇸美国-04"
-      - "[A] 🇸🇬新加坡-01"
-      - "[A] 🇸🇬新加坡-02"
-      - "[A] 🇸🇬新加坡-03"
-      - "[A] 🇭🇰香港-01"
-      - "[A] 🇭🇰香港-03"
-      - "[A] 🇭🇰香港-04"
-      - "[A] 🇭🇰香港-05"
-      - "[A] 🇭🇰香港-06"
-      - "[A] 🇯🇵日本-01 | x2"
-      - "[A] 🇯🇵日本-02"
-      - "[A] 🇯🇵日本-04"
-      - "[A] 🇯🇵日本-05"
-      - "[A] 🇯🇵日本-06"
-      - "[B] 🇭🇰HK-香港01"
-      - "[B] 🇭🇰HK-香港02"
-      - "[B] 🇭🇰HK-香港03"
-      - "[B] 🇭🇰HKG-香港01"
-      - "[B] 🇭🇰HKG-香港02"
-      - "[B] 🇭🇰HKG-香港03"
-      - "[B] 🇲🇴MFM-澳门01"
-      - "[B] 🇲🇴MFM-澳门02"
-      - "[B] 🇲🇴MFM-澳门03"
-      - "[B] 🇹🇼TWN-台湾01"
-      - "[B] 🇹🇼TWN-台湾02"
-      - "[B] 🇹🇼TWN-台湾03"
-      - "[B] 🇹🇭BBK-泰国01"
-      - "[B] 🇹🇭BBK-泰国02"
-      - "[B] 🇹🇭BBK-泰国03"
-      - "[B] 🇸🇬SGP-新加坡01"
-      - "[B] 🇸🇬SGP-新加坡02"
-      - "[B] 🇸🇬SGP-新加坡03"
-      - "[B] 🇸🇬SIN-新加坡01"
-      - "[B] 🇸🇬SIN-新加坡02"
-      - "[B] 🇸🇬SIN-新加坡03"
-      - "[B] 🇲🇾KUL-马来西亚01"
-      - "[B] 🇲🇾KUL-马来西亚02"
-      - "[B] 🇲🇾KUL-马来西亚03"
-      - "[B] 🇻🇳HAN-越南01"
-      - "[B] 🇻🇳HAN-越南02"
-      - "[B] 🇻🇳HAN-越南03"
-      - "[B] 🇯🇵JPN-日本01"
-      - "[B] 🇯🇵JPN-日本02"
-      - "[B] 🇯🇵JPN-日本03"
-      - "[B] 🇯🇵TYO-日本01"
-      - "[B] 🇯🇵TYO-日本02"
-      - "[B] 🇯🇵TYO-日本03"
-      - "[B] 🇰🇷GMP-韩国01"
-      - "[B] 🇰🇷GMP-韩国02"
-      - "[B] 🇰🇷GMP-韩国03"
-      - "[B] 🇺🇸USA-美国01"
-      - "[B] 🇺🇸USA-美国02"
-      - "[B] 🇺🇸USA-美国03"
-      - "[B] 🇺🇸LAX-美国01"
-      - "[B] 🇺🇸LAX-美国02"
-      - "[B] 🇺🇸LAX-美国03"
-      - "[B] 🇬🇧GBR-英国01"
-      - "[B] 🇬🇧GBR-英国02"
-      - "[B] 🇬🇧GBR-英国03"
-      - "[C] 日本-东京-B3-36"
-      - "[C] 日本-东京-H2-186"
-      - "[C] 香港-H1-241"
-      - "[C] 香港-Y2-61"
-      - "[C] 美国-洛杉矶-B3-31"
-      - "[C] 加拿大-温哥华-B3-06"
-      - "[C] 荷兰-阿姆斯特丹-B3-16"
-      - "[C] 美国-洛杉矶-B1-26"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
     url: "https://speed.cloudflare.com/__down?bytes=262144"
     interval: 600
   - name: "🎯 节点选择"
@@ -1389,81 +525,37 @@ proxy-groups:
       - "🚀 自动优选"
       - "♻️ 故障转移"
       - "DIRECT"
-      - "[A] 🇯🇵日本樱花"
-      - "[A] 🇰🇷韩国-03 | 家宽 | x2"
-      - "[A] 🇰🇷韩国-04 | 家宽 | x2"
-      - "[A] 🇨🇳台湾-01"
-      - "[A] 🇨🇳台湾-02"
-      - "[A] 🇺🇸美国-01"
-      - "[A] 🇺🇸美国-02"
-      - "[A] 🇺🇸美国-03"
-      - "[A] 🇺🇸美国-04"
-      - "[A] 🇸🇬新加坡-01"
-      - "[A] 🇸🇬新加坡-02"
-      - "[A] 🇸🇬新加坡-03"
-      - "[A] 🇭🇰香港-01"
-      - "[A] 🇭🇰香港-03"
-      - "[A] 🇭🇰香港-04"
-      - "[A] 🇭🇰香港-05"
-      - "[A] 🇭🇰香港-06"
-      - "[A] 🇯🇵日本-01 | x2"
-      - "[A] 🇯🇵日本-02"
-      - "[A] 🇯🇵日本-04"
-      - "[A] 🇯🇵日本-05"
-      - "[A] 🇯🇵日本-06"
-      - "[B] 🇭🇰HK-香港01"
-      - "[B] 🇭🇰HK-香港02"
-      - "[B] 🇭🇰HK-香港03"
-      - "[B] 🇭🇰HKG-香港01"
-      - "[B] 🇭🇰HKG-香港02"
-      - "[B] 🇭🇰HKG-香港03"
-      - "[B] 🇲🇴MFM-澳门01"
-      - "[B] 🇲🇴MFM-澳门02"
-      - "[B] 🇲🇴MFM-澳门03"
-      - "[B] 🇹🇼TWN-台湾01"
-      - "[B] 🇹🇼TWN-台湾02"
-      - "[B] 🇹🇼TWN-台湾03"
-      - "[B] 🇹🇭BBK-泰国01"
-      - "[B] 🇹🇭BBK-泰国02"
-      - "[B] 🇹🇭BBK-泰国03"
-      - "[B] 🇸🇬SGP-新加坡01"
-      - "[B] 🇸🇬SGP-新加坡02"
-      - "[B] 🇸🇬SGP-新加坡03"
-      - "[B] 🇸🇬SIN-新加坡01"
-      - "[B] 🇸🇬SIN-新加坡02"
-      - "[B] 🇸🇬SIN-新加坡03"
-      - "[B] 🇲🇾KUL-马来西亚01"
-      - "[B] 🇲🇾KUL-马来西亚02"
-      - "[B] 🇲🇾KUL-马来西亚03"
-      - "[B] 🇻🇳HAN-越南01"
-      - "[B] 🇻🇳HAN-越南02"
-      - "[B] 🇻🇳HAN-越南03"
-      - "[B] 🇯🇵JPN-日本01"
-      - "[B] 🇯🇵JPN-日本02"
-      - "[B] 🇯🇵JPN-日本03"
-      - "[B] 🇯🇵TYO-日本01"
-      - "[B] 🇯🇵TYO-日本02"
-      - "[B] 🇯🇵TYO-日本03"
-      - "[B] 🇰🇷GMP-韩国01"
-      - "[B] 🇰🇷GMP-韩国02"
-      - "[B] 🇰🇷GMP-韩国03"
-      - "[B] 🇺🇸USA-美国01"
-      - "[B] 🇺🇸USA-美国02"
-      - "[B] 🇺🇸USA-美国03"
-      - "[B] 🇺🇸LAX-美国01"
-      - "[B] 🇺🇸LAX-美国02"
-      - "[B] 🇺🇸LAX-美国03"
-      - "[B] 🇬🇧GBR-英国01"
-      - "[B] 🇬🇧GBR-英国02"
-      - "[B] 🇬🇧GBR-英国03"
-      - "[C] 日本-东京-B3-36"
-      - "[C] 日本-东京-H2-186"
-      - "[C] 香港-H1-241"
-      - "[C] 香港-Y2-61"
-      - "[C] 美国-洛杉矶-B3-31"
-      - "[C] 加拿大-温哥华-B3-06"
-      - "[C] 荷兰-阿姆斯特丹-B3-16"
-      - "[C] 美国-洛杉矶-B1-26"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
+      - "[object Object]"
 
 rules:
   - "DOMAIN-SUFFIX,localhost,DIRECT"
