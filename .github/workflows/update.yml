@@ -29,9 +29,9 @@ jobs:
           lines = open(p, encoding='utf-8').readlines()
           NODE = re.compile(r'^  - name:')
           TOP = re.compile(r'^\S')
-          VLESS = re.compile(r'^\s+type:\s*"?vless"?\s*$')
-          ENC = re.compile(r'^(\s+encryption:\s*)"?null"?\s*$')
+          VLESS = re.compile(r'^\s+type: "?vless"?\s*$')
           TYPE = re.compile(r'^(\s+)type:')
+          ENC = re.compile(r'^\s+encryption:')
           out, i, n = [], 0, len(lines)
           while i < n:
               line = lines[i]
@@ -44,25 +44,27 @@ jobs:
               if any(VLESS.match(b) for b in block):
                   nb, has = [], False
                   for b in block:
-                      if re.match(r'^\s+encryption:', b):
+                      if 'encryption:' in b:
                           has = True
-                          b = ENC.sub(r'\1"none"', b)
+                          b = b.replace('encryption: "null"', 'encryption: "none"')
+                          b = b.replace('encryption: null', 'encryption: "none"')
                       nb.append(b)
                   if not has:
                       for k, b in enumerate(nb):
                           m = TYPE.match(b)
                           if m:
-                              nb.insert(k+1, f'{m.group(1)}encryption: "none"\n')
+                              nb.insert(k + 1, f'{m.group(1)}encryption: "none"\n')
                               break
                   out.extend(nb)
               else:
                   out.extend(block)
               i = j
           open(p, 'w', encoding='utf-8').writelines(out)
-          print('normalized vless encryption')
+          print('normalized')
           PY
-          grep -c 'encryption: "none"' clash.yaml
-          ! grep -q 'encryption: "null"' clash.yaml || exit 1
+          echo "null count: $(grep -c 'encryption: \"null\"' clash.yaml || true)"
+          echo "none count: $(grep -c 'encryption: \"none\"' clash.yaml || true)"
+          python3 -c "import re;s=open('clash.yaml').read();assert 'encryption: \"null\"' not in s;print('no null ok')"
       - name: Commit
         run: |
           git config user.name 'bot'
