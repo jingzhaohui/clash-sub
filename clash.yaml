@@ -1,8 +1,9 @@
 # ============================================================
 # 由订阅合并器自动生成，请勿手动编辑本文件
-# 生成时间: 2026-12-06T04:22:04.363Z
+# 生成时间: 2026-12-06T09:20:26.845Z
 # 订阅状态（失效订阅已自动剔除）：
-#   [A] 主订阅 gzi8998: 正常 | 23 节点 | 有效
+#   [A] 主订阅 gzi8998: 正常 | 24 节点 | 有效
+#   [D] 不限时机场 xm-pass: 正常 | 44 节点 | 有效
 #   [B] 茶艺云 50G 体验: 获取失败（已剔除） | 0 节点 | HTTP 403
 #   [C] 签到订阅 65.49.230.7: 正常 | 40 节点 | 实时拉取失败，用内置快照(HTTP 403)
 # ============================================================
@@ -89,6 +90,38 @@ proxies:
   - name: "[A] 🇯🇵日本AWS四号"
     type: "vless"
     server: "aws-hk.nekocloud.pw"
+    port: 54321
+    uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "ios"
+    servername: "download-porter.hoyoverse.com"
+    reality-opts:
+      public-key: "lUAIL2pckjRfQk11ttEJM4GWPp_h5VZK_c95eGxcBgs"
+      short-id: "28b45d31"
+      support-x25519mlkem768: true
+    encryption: "none"
+  - name: "[A] 🇯🇵日本AWS五号"
+    type: "vless"
+    server: "aws-sg.nekocloud.pw"
+    port: 54321
+    uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "ios"
+    servername: "download-porter.hoyoverse.com"
+    reality-opts:
+      public-key: "lUAIL2pckjRfQk11ttEJM4GWPp_h5VZK_c95eGxcBgs"
+      short-id: "28b45d31"
+      support-x25519mlkem768: true
+    encryption: "none"
+  - name: "[A] 🇯🇵日本AWS六号"
+    type: "vless"
+    server: "aws-sg.nekocloud.pw"
     port: 54321
     uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
     udp: true
@@ -222,22 +255,6 @@ proxies:
     sni: "sg-gcp-01.xn--9kqp42aims.top"
     type: "hysteria2"
     password: "5156b999-b946-4d6f-a17f-91df2d1101dc"
-  - name: "[A] 🇭🇰香港-01"
-    type: "vless"
-    server: "tw-01.xn--9kqp42aims.top"
-    port: 443
-    uuid: "5156b999-b946-4d6f-a17f-91df2d1101dc"
-    udp: true
-    flow: "xtls-rprx-vision"
-    tls: true
-    skip-cert-verify: false
-    client-fingerprint: "ios"
-    servername: "osxapps.itunes.apple.com"
-    reality-opts:
-      public-key: "XrODOYZjTFswxg8U00KYvhTf4WxwvDeTlBC1IThs61g"
-      short-id: "9d16ae58"
-      support-x25519mlkem768: true
-    encryption: "none"
   - name: "[A] 🇭🇰香港-03"
     server: "tw-01.xn--9kqp42aims.top"
     port: 65504
@@ -332,6 +349,699 @@ proxies:
       short-id: "60eebf51"
       support-x25519mlkem768: true
     encryption: "none"
+  - name: "[D] 🇬🇧英国-住宅02"
+    type: "vless"
+    server: "yydsnwhgwlsgxjp.jiedddym.com"
+    port: 20894
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "7zJHKYqVaw2u6BYRA3E4zXJy4bn2uAhD7XeaWvOgiT0"
+      short-id: "e5b53356316d2a93"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇺🇸美国-住宅03"
+    type: "vless"
+    server: "hahamlxyyydsxyzdnlw.jiedddym.com"
+    port: 16624
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "7ZoIIHoMoH_hhPIOQcHC9hwYc7S_m5caK-rpDXmhY2g"
+      short-id: "d0dc35bffc929a"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇨🇳台湾-住宅1-1"
+    type: "vless"
+    server: "zzsgyydshhybgwxxn.jiedddym.com"
+    port: 23368
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "4NLhjpeAjWMEJ3jAPQi48QeMk63I0G-jCKe4a17PyQo"
+      short-id: "6a3bf5a3024ffb95"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇨🇳台湾-住宅"
+    type: "vless"
+    server: "twszhrmghgdgyltssbkqf.jiedddym.com"
+    port: 443
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "4NLhjpeAjWMEJ3jAPQi48QeMk63I0G-jCKe4a17PyQo"
+      short-id: "6a3bf5a3024ffb95"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇸🇬新加坡-流媒体05"
+    type: "vless"
+    server: "sghhydxcrbrqzxmf.jiedddym.com"
+    port: 443
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "ORgb04uwnoyisT7DCKkrvXBXhq02KEixsVzOCSIDwgA"
+      short-id: "a0591e4be37fa500"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇨🇳香港-i-Cable02"
+    type: "anytls"
+    server: "bbwhgwlbcbg.jiedddym.com"
+    port: 48513
+    password: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    udp: true
+    sni: "yydsxgjkhkbscwl.jiedddym.com"
+  - name: "[D] 🇺🇸美国-纽约原生01"
+    type: "vless"
+    server: "crgwntjqdnlmyxnlggbrdnlm.jiedddym.com"
+    port: 52327
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "u0WwIXUBWDFSZ1Yk1lLG8WPgaZzmbykn-LOKKeWgyAw"
+      short-id: "991dc78a1a220c8a"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇺🇸美国-纽约原生02"
+    type: "vless"
+    server: "yydsnwhgwlsgxjp.jiedddym.com"
+    port: 47420
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "u0WwIXUBWDFSZ1Yk1lLG8WPgaZzmbykn-LOKKeWgyAw"
+      short-id: "991dc78a1a220c8a"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇻🇳越南-原生02"
+    type: "anytls"
+    server: "bbwhgwlbcbg.jiedddym.com"
+    port: 34695
+    password: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    udp: true
+    sni: "ynmzssbhzmsjd.jiedddym.com"
+  - name: "[D] 🇨🇳香港-原生htk高速1"
+    type: "vless"
+    server: "xgadnlwyydshhybqw.jiedddym.com"
+    port: 443
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "0WKII3IYA865jAwxIw7qAO21CZfS3PqRvP_kPX8rpAk"
+      short-id: "82168a3df58c26c2"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇸🇬新加坡-流媒体03"
+    type: "vless"
+    server: "yydsnwhgwlsgxjp.jiedddym.com"
+    port: 46304
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "W4WKh0wCrw5rGG95zBTBqFrz0JBY_Qe2wuxKfqpK_y0"
+      short-id: "37eea37a525d9782"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇭🇰香港-原生hkt高速03"
+    type: "vless"
+    server: "nhhktpkdmxdnsh.jiedddym.com"
+    port: 443
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "vbWDMoKkAIXwu6P4YwbnwumzlBQJ-_NvsdGKGX0YZUU"
+      short-id: "f7a358f9bab3"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇯🇵日本-流媒体01"
+    type: "vless"
+    server: "crgwntjqdnlmyxnlggbrdnlm.jiedddym.com"
+    port: 29912
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "rKuLCKX4zOnJ7gBDro8XnZynvnef3uOb2dx5q53_-34"
+      short-id: "e44c096bc30aa2bc"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇸🇬新加坡-流媒体01"
+    type: "vless"
+    server: "crgwntjqdnlmyxnlggbrdnlm.jiedddym.com"
+    port: 35403
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "W4WKh0wCrw5rGG95zBTBqFrz0JBY_Qe2wuxKfqpK_y0"
+      short-id: "37eea37a525d9782"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇻🇳越南-原生03"
+    type: "anytls"
+    server: "yydsnwhgwlsgxjp.jiedddym.com"
+    port: 27585
+    password: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    udp: true
+    sni: "ynmzssbhzmsjd.jiedddym.com"
+  - name: "[D] 🇨🇳香港-原生htk高速2"
+    type: "vless"
+    server: "nmhcrgmsdgwlgyzxf.jiedddym.com"
+    port: 443
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "p93hT_itp1Jzc1m9NnbJ57SBtgFcu1__9E_6O98PgQA"
+      short-id: "c2827ff6cfccb789"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇯🇵日本-流媒体02"
+    type: "vless"
+    server: "rbjpavhhddnlmcs.jiedddym.com"
+    port: 443
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "j1fUBhMFG8WkVWFqdtcTvTkzaBUcugiU_DMO2wn-fhw"
+      short-id: "4d34f7c30d94"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇸🇬新加坡-流媒体06"
+    type: "vless"
+    server: "hahamlxyyydsxyzdnlw.jiedddym.com"
+    port: 65437
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "W4WKh0wCrw5rGG95zBTBqFrz0JBY_Qe2wuxKfqpK_y0"
+      short-id: "37eea37a525d9782"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇭🇰香港-流媒体01"
+    type: "anytls"
+    server: "crgwntjqdnlmyxnlggbrdnlm.jiedddym.com"
+    port: 28723
+    password: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    udp: true
+    sni: "akahkakhknmbzqwcnpy.jiedddym.com"
+  - name: "[D] 🇨🇳香港-i-Cable01"
+    type: "anytls"
+    server: "crgwntjqdnlmyxnlggbrdnlm.jiedddym.com"
+    port: 65255
+    password: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    udp: true
+    sni: "yydsxgjkhkbscwl.jiedddym.com"
+  - name: "[D] 🇺🇸美国-拉斯维加斯原生02"
+    type: "vless"
+    server: "yydsnwhgwlsgxjp.jiedddym.com"
+    port: 31237
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "LhSYpu-xIL_xCYBc9D_dVldm4Mto7rq-ZUk5O_d7uTY"
+      short-id: "1b494b33ce630d"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇯🇵日本-流媒体03"
+    type: "vless"
+    server: "rbdyggjggjnjwwj.jiedddym.com"
+    port: 443
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "T1UdrBI2SR1x1mzWuO6pyBoNzsgGvFHsKpeU7SAH_l0"
+      short-id: "c0cf35876cfdbd"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇭🇰香港-原生hkt高速04"
+    type: "vless"
+    server: "nhhkwhqwlqqnxxnddnccn.jiedddym.com"
+    port: 443
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "QSi3qBE9Ox0owGaZ3tLwPGEjAM4PqeQxpmi3P2YGuFk"
+      short-id: "72e5e56cd096"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇸🇬新加坡-流媒体04"
+    type: "vless"
+    server: "ggxdxbgwhwhdnlw.jiedddym.com"
+    port: 443
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "UV3DQ-DYInHcJSTe29SVWBycIeQHJhccfQQ3AtKXckQ"
+      short-id: "62a0992c67ecd1"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇯🇵日本-流媒体04"
+    type: "vless"
+    server: "gszmstggdxdg.jiedddym.com"
+    port: 443
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "8hxYBO-L6uzDB_5ujqvPmDGv7WRbi3Lxk46ZupYUzU0"
+      short-id: "a76d46314eba"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇸🇬新加坡-流媒体02"
+    type: "vless"
+    server: "bbwhgwlbcbg.jiedddym.com"
+    port: 28344
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "W4WKh0wCrw5rGG95zBTBqFrz0JBY_Qe2wuxKfqpK_y0"
+      short-id: "37eea37a525d9782"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇨🇳香港-i-Cable03"
+    type: "anytls"
+    server: "yydsnwhgwlsgxjp.jiedddym.com"
+    port: 13021
+    password: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    udp: true
+    sni: "yydsxgjkhkbscwl.jiedddym.com"
+  - name: "[D] 🇭🇰香港-流媒体03"
+    type: "anytls"
+    server: "yydsnwhgwlsgxjp.jiedddym.com"
+    port: 27734
+    password: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    udp: true
+    sni: "akahkakhknmbzqwcnpy.jiedddym.com"
+  - name: "[D] 🇭🇰香港-原生hkt高速03-1"
+    type: "vless"
+    server: "zzsgyydshhybgwxxn.jiedddym.com"
+    port: 44577
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "vbWDMoKkAIXwu6P4YwbnwumzlBQJ-_NvsdGKGX0YZUU"
+      short-id: "f7a358f9bab3"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇨🇳香港-原生htk高速2-3"
+    type: "vless"
+    server: "zzsgyydshhybgwxxn.jiedddym.com"
+    port: 64384
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "p93hT_itp1Jzc1m9NnbJ57SBtgFcu1__9E_6O98PgQA"
+      short-id: "c2827ff6cfccb789"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇨🇳香港-原生htk高速2-2"
+    type: "vless"
+    server: "hahamlxyyydsxyzdnlw.jiedddym.com"
+    port: 14780
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "p93hT_itp1Jzc1m9NnbJ57SBtgFcu1__9E_6O98PgQA"
+      short-id: "c2827ff6cfccb789"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇨🇳香港-原生htk高速1-1"
+    type: "vless"
+    server: "hahamlxyyydsxyzdnlw.jiedddym.com"
+    port: 35650
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "0WKII3IYA865jAwxIw7qAO21CZfS3PqRvP_kPX8rpAk"
+      short-id: "82168a3df58c26c2"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇺🇸美国-拉斯维加斯原生01"
+    type: "vless"
+    server: "crgwntjqdnlmyxnlggbrdnlm.jiedddym.com"
+    port: 58475
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "LhSYpu-xIL_xCYBc9D_dVldm4Mto7rq-ZUk5O_d7uTY"
+      short-id: "1b494b33ce630d"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇭🇰香港-流媒体02"
+    type: "anytls"
+    server: "bbwhgwlbcbg.jiedddym.com"
+    port: 18692
+    password: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    udp: true
+    sni: "akahkakhknmbzqwcnpy.jiedddym.com"
+  - name: "[D] 🇯🇵日本-流媒体05"
+    type: "vless"
+    server: "hahamlxyyydsxyzdnlw.jiedddym.com"
+    port: 52975
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "rKuLCKX4zOnJ7gBDro8XnZynvnef3uOb2dx5q53_-34"
+      short-id: "e44c096bc30aa2bc"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇻🇳越南-原生01"
+    type: "anytls"
+    server: "crgwntjqdnlmyxnlggbrdnlm.jiedddym.com"
+    port: 32534
+    password: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    udp: true
+    sni: "ynmzssbhzmsjd.jiedddym.com"
+  - name: "[D] 🇨🇳香港-原生htk高速1-2"
+    type: "vless"
+    server: "crgwntjqdnlmyxnlggbrdnlm.jiedddym.com"
+    port: 14881
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "0WKII3IYA865jAwxIw7qAO21CZfS3PqRvP_kPX8rpAk"
+      short-id: "82168a3df58c26c2"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇭🇰香港-原生hkt高速04-1"
+    type: "vless"
+    server: "zzsgyydshhybgwxxn.jiedddym.com"
+    port: 10967
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "QSi3qBE9Ox0owGaZ3tLwPGEjAM4PqeQxpmi3P2YGuFk"
+      short-id: "72e5e56cd096"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇺🇸美国-住宅02"
+    type: "vless"
+    server: "yydsnwhgwlsgxjp.jiedddym.com"
+    port: 37363
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "7ZoIIHoMoH_hhPIOQcHC9hwYc7S_m5caK-rpDXmhY2g"
+      short-id: "d0dc35bffc929a"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇭🇰香港-hkb家宽2-1"
+    type: "vless"
+    server: "hahamlxyyydsxyzdnlw.jiedddym.com"
+    port: 38834
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "HcSMmb4FDChs0O9atnJjDMvysBQEQ1O4tAuxv0gTJSM"
+      short-id: "28792f8a4102dc"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇨🇳香港hkb家宽1-2"
+    type: "vless"
+    server: "zzsgyydshhybgwxxn.jiedddym.com"
+    port: 63928
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "Pef9P21dcqJonYYoNMTFnZzhgKOsGwiUeiKvrzVwDh4"
+      short-id: "e4c913477a46ad"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇬🇧英国-住宅01"
+    type: "vless"
+    server: "crgwntjqdnlmyxnlggbrdnlm.jiedddym.com"
+    port: 48606
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "7zJHKYqVaw2u6BYRA3E4zXJy4bn2uAhD7XeaWvOgiT0"
+      short-id: "e5b53356316d2a93"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇭🇰香港-hkb家宽2-2"
+    type: "vless"
+    server: "zzsgyydshhybgwxxn.jiedddym.com"
+    port: 53762
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "DM0i3eF_1kiKbRKjFh4JVdg7ZqF3xOWG6H9Dk0-y6XM"
+      short-id: "0db7c9e0137f49e2"
+    client-fingerprint: "ios"
+    network: "tcp"
+  - name: "[D] 🇰🇷韩国-住宅01"
+    type: "vless"
+    server: "crgwntjqdnlmyxnlggbrdnlm.jiedddym.com"
+    port: 20903
+    uuid: "b59b6535-5309-4646-b2ee-b57ed5519c56"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    flow: "xtls-rprx-vision"
+    encryption: "none"
+    tls: true
+    skip-cert-verify: false
+    servername: "fastcdn.hoyoverse.com"
+    reality-opts:
+      public-key: "Cp7TKdme39Ef-MAmZxJJthMbX8YHC2PdDgwnnUAEimQ"
+      short-id: "34a4fa87a3ae811a"
+    client-fingerprint: "ios"
+    network: "tcp"
   - name: "[C] 日本-东京-B3-36"
     type: "vless"
     server: "74.82.223.97"
@@ -449,74 +1159,164 @@ proxy-groups:
   - name: "🚀 自动优选"
     type: "url-test"
     proxies:
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
+      - "[A] 🇯🇵日本AWS一号"
+      - "[A] 🇯🇵日本AWS二号"
+      - "[A] 🇯🇵日本AWS三号"
+      - "[A] 🇯🇵日本AWS四号"
+      - "[A] 🇯🇵日本AWS五号"
+      - "[A] 🇯🇵日本AWS六号"
+      - "[A] 🇺🇸美国-01"
+      - "[A] 🇺🇸美国-02"
+      - "[A] 🇺🇸美国-03"
+      - "[A] 🇺🇸美国-04"
+      - "[A] 🇰🇷韩国-03 | 家宽 | x2"
+      - "[A] 🇰🇷韩国-04 | 家宽 | x2"
+      - "[A] 🇨🇳台湾-01"
+      - "[A] 🇨🇳台湾-02"
+      - "[A] 🇸🇬新加坡-01"
+      - "[A] 🇸🇬新加坡-03"
+      - "[A] 🇸🇬新加坡-04"
+      - "[A] 🇭🇰香港-03"
+      - "[A] 🇭🇰香港-04"
+      - "[A] 🇯🇵日本-02"
+      - "[A] 🇯🇵日本-03"
+      - "[A] 🇯🇵日本-04"
+      - "[A] 🇯🇵日本-05"
+      - "[A] 🇯🇵日本-06"
+      - "[D] 🇬🇧英国-住宅02"
+      - "[D] 🇺🇸美国-住宅03"
+      - "[D] 🇨🇳台湾-住宅1-1"
+      - "[D] 🇨🇳台湾-住宅"
+      - "[D] 🇸🇬新加坡-流媒体05"
+      - "[D] 🇨🇳香港-i-Cable02"
+      - "[D] 🇺🇸美国-纽约原生01"
+      - "[D] 🇺🇸美国-纽约原生02"
+      - "[D] 🇻🇳越南-原生02"
+      - "[D] 🇨🇳香港-原生htk高速1"
+      - "[D] 🇸🇬新加坡-流媒体03"
+      - "[D] 🇭🇰香港-原生hkt高速03"
+      - "[D] 🇯🇵日本-流媒体01"
+      - "[D] 🇸🇬新加坡-流媒体01"
+      - "[D] 🇻🇳越南-原生03"
+      - "[D] 🇨🇳香港-原生htk高速2"
+      - "[D] 🇯🇵日本-流媒体02"
+      - "[D] 🇸🇬新加坡-流媒体06"
+      - "[D] 🇭🇰香港-流媒体01"
+      - "[D] 🇨🇳香港-i-Cable01"
+      - "[D] 🇺🇸美国-拉斯维加斯原生02"
+      - "[D] 🇯🇵日本-流媒体03"
+      - "[D] 🇭🇰香港-原生hkt高速04"
+      - "[D] 🇸🇬新加坡-流媒体04"
+      - "[D] 🇯🇵日本-流媒体04"
+      - "[D] 🇸🇬新加坡-流媒体02"
+      - "[D] 🇨🇳香港-i-Cable03"
+      - "[D] 🇭🇰香港-流媒体03"
+      - "[D] 🇭🇰香港-原生hkt高速03-1"
+      - "[D] 🇨🇳香港-原生htk高速2-3"
+      - "[D] 🇨🇳香港-原生htk高速2-2"
+      - "[D] 🇨🇳香港-原生htk高速1-1"
+      - "[D] 🇺🇸美国-拉斯维加斯原生01"
+      - "[D] 🇭🇰香港-流媒体02"
+      - "[D] 🇯🇵日本-流媒体05"
+      - "[D] 🇻🇳越南-原生01"
+      - "[D] 🇨🇳香港-原生htk高速1-2"
+      - "[D] 🇭🇰香港-原生hkt高速04-1"
+      - "[D] 🇺🇸美国-住宅02"
+      - "[D] 🇭🇰香港-hkb家宽2-1"
+      - "[D] 🇨🇳香港hkb家宽1-2"
+      - "[D] 🇬🇧英国-住宅01"
+      - "[D] 🇭🇰香港-hkb家宽2-2"
+      - "[D] 🇰🇷韩国-住宅01"
+      - "[C] 日本-东京-B3-36"
+      - "[C] 日本-东京-H2-186"
+      - "[C] 香港-H1-241"
+      - "[C] 香港-Y2-61"
+      - "[C] 美国-洛杉矶-B3-31"
+      - "[C] 加拿大-温哥华-B3-06"
+      - "[C] 荷兰-阿姆斯特丹-B3-16"
+      - "[C] 美国-洛杉矶-B1-26"
     url: "https://speed.cloudflare.com/__down?bytes=262144"
     interval: 900
     tolerance: 250
   - name: "♻️ 故障转移"
     type: "fallback"
     proxies:
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
+      - "[A] 🇯🇵日本AWS一号"
+      - "[A] 🇯🇵日本AWS二号"
+      - "[A] 🇯🇵日本AWS三号"
+      - "[A] 🇯🇵日本AWS四号"
+      - "[A] 🇯🇵日本AWS五号"
+      - "[A] 🇯🇵日本AWS六号"
+      - "[A] 🇺🇸美国-01"
+      - "[A] 🇺🇸美国-02"
+      - "[A] 🇺🇸美国-03"
+      - "[A] 🇺🇸美国-04"
+      - "[A] 🇰🇷韩国-03 | 家宽 | x2"
+      - "[A] 🇰🇷韩国-04 | 家宽 | x2"
+      - "[A] 🇨🇳台湾-01"
+      - "[A] 🇨🇳台湾-02"
+      - "[A] 🇸🇬新加坡-01"
+      - "[A] 🇸🇬新加坡-03"
+      - "[A] 🇸🇬新加坡-04"
+      - "[A] 🇭🇰香港-03"
+      - "[A] 🇭🇰香港-04"
+      - "[A] 🇯🇵日本-02"
+      - "[A] 🇯🇵日本-03"
+      - "[A] 🇯🇵日本-04"
+      - "[A] 🇯🇵日本-05"
+      - "[A] 🇯🇵日本-06"
+      - "[D] 🇬🇧英国-住宅02"
+      - "[D] 🇺🇸美国-住宅03"
+      - "[D] 🇨🇳台湾-住宅1-1"
+      - "[D] 🇨🇳台湾-住宅"
+      - "[D] 🇸🇬新加坡-流媒体05"
+      - "[D] 🇨🇳香港-i-Cable02"
+      - "[D] 🇺🇸美国-纽约原生01"
+      - "[D] 🇺🇸美国-纽约原生02"
+      - "[D] 🇻🇳越南-原生02"
+      - "[D] 🇨🇳香港-原生htk高速1"
+      - "[D] 🇸🇬新加坡-流媒体03"
+      - "[D] 🇭🇰香港-原生hkt高速03"
+      - "[D] 🇯🇵日本-流媒体01"
+      - "[D] 🇸🇬新加坡-流媒体01"
+      - "[D] 🇻🇳越南-原生03"
+      - "[D] 🇨🇳香港-原生htk高速2"
+      - "[D] 🇯🇵日本-流媒体02"
+      - "[D] 🇸🇬新加坡-流媒体06"
+      - "[D] 🇭🇰香港-流媒体01"
+      - "[D] 🇨🇳香港-i-Cable01"
+      - "[D] 🇺🇸美国-拉斯维加斯原生02"
+      - "[D] 🇯🇵日本-流媒体03"
+      - "[D] 🇭🇰香港-原生hkt高速04"
+      - "[D] 🇸🇬新加坡-流媒体04"
+      - "[D] 🇯🇵日本-流媒体04"
+      - "[D] 🇸🇬新加坡-流媒体02"
+      - "[D] 🇨🇳香港-i-Cable03"
+      - "[D] 🇭🇰香港-流媒体03"
+      - "[D] 🇭🇰香港-原生hkt高速03-1"
+      - "[D] 🇨🇳香港-原生htk高速2-3"
+      - "[D] 🇨🇳香港-原生htk高速2-2"
+      - "[D] 🇨🇳香港-原生htk高速1-1"
+      - "[D] 🇺🇸美国-拉斯维加斯原生01"
+      - "[D] 🇭🇰香港-流媒体02"
+      - "[D] 🇯🇵日本-流媒体05"
+      - "[D] 🇻🇳越南-原生01"
+      - "[D] 🇨🇳香港-原生htk高速1-2"
+      - "[D] 🇭🇰香港-原生hkt高速04-1"
+      - "[D] 🇺🇸美国-住宅02"
+      - "[D] 🇭🇰香港-hkb家宽2-1"
+      - "[D] 🇨🇳香港hkb家宽1-2"
+      - "[D] 🇬🇧英国-住宅01"
+      - "[D] 🇭🇰香港-hkb家宽2-2"
+      - "[D] 🇰🇷韩国-住宅01"
+      - "[C] 日本-东京-B3-36"
+      - "[C] 日本-东京-H2-186"
+      - "[C] 香港-H1-241"
+      - "[C] 香港-Y2-61"
+      - "[C] 美国-洛杉矶-B3-31"
+      - "[C] 加拿大-温哥华-B3-06"
+      - "[C] 荷兰-阿姆斯特丹-B3-16"
+      - "[C] 美国-洛杉矶-B1-26"
     url: "https://speed.cloudflare.com/__down?bytes=262144"
     interval: 600
   - name: "🎯 节点选择"
@@ -525,37 +1325,82 @@ proxy-groups:
       - "🚀 自动优选"
       - "♻️ 故障转移"
       - "DIRECT"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
-      - "[object Object]"
+      - "[A] 🇯🇵日本AWS一号"
+      - "[A] 🇯🇵日本AWS二号"
+      - "[A] 🇯🇵日本AWS三号"
+      - "[A] 🇯🇵日本AWS四号"
+      - "[A] 🇯🇵日本AWS五号"
+      - "[A] 🇯🇵日本AWS六号"
+      - "[A] 🇺🇸美国-01"
+      - "[A] 🇺🇸美国-02"
+      - "[A] 🇺🇸美国-03"
+      - "[A] 🇺🇸美国-04"
+      - "[A] 🇰🇷韩国-03 | 家宽 | x2"
+      - "[A] 🇰🇷韩国-04 | 家宽 | x2"
+      - "[A] 🇨🇳台湾-01"
+      - "[A] 🇨🇳台湾-02"
+      - "[A] 🇸🇬新加坡-01"
+      - "[A] 🇸🇬新加坡-03"
+      - "[A] 🇸🇬新加坡-04"
+      - "[A] 🇭🇰香港-03"
+      - "[A] 🇭🇰香港-04"
+      - "[A] 🇯🇵日本-02"
+      - "[A] 🇯🇵日本-03"
+      - "[A] 🇯🇵日本-04"
+      - "[A] 🇯🇵日本-05"
+      - "[A] 🇯🇵日本-06"
+      - "[D] 🇬🇧英国-住宅02"
+      - "[D] 🇺🇸美国-住宅03"
+      - "[D] 🇨🇳台湾-住宅1-1"
+      - "[D] 🇨🇳台湾-住宅"
+      - "[D] 🇸🇬新加坡-流媒体05"
+      - "[D] 🇨🇳香港-i-Cable02"
+      - "[D] 🇺🇸美国-纽约原生01"
+      - "[D] 🇺🇸美国-纽约原生02"
+      - "[D] 🇻🇳越南-原生02"
+      - "[D] 🇨🇳香港-原生htk高速1"
+      - "[D] 🇸🇬新加坡-流媒体03"
+      - "[D] 🇭🇰香港-原生hkt高速03"
+      - "[D] 🇯🇵日本-流媒体01"
+      - "[D] 🇸🇬新加坡-流媒体01"
+      - "[D] 🇻🇳越南-原生03"
+      - "[D] 🇨🇳香港-原生htk高速2"
+      - "[D] 🇯🇵日本-流媒体02"
+      - "[D] 🇸🇬新加坡-流媒体06"
+      - "[D] 🇭🇰香港-流媒体01"
+      - "[D] 🇨🇳香港-i-Cable01"
+      - "[D] 🇺🇸美国-拉斯维加斯原生02"
+      - "[D] 🇯🇵日本-流媒体03"
+      - "[D] 🇭🇰香港-原生hkt高速04"
+      - "[D] 🇸🇬新加坡-流媒体04"
+      - "[D] 🇯🇵日本-流媒体04"
+      - "[D] 🇸🇬新加坡-流媒体02"
+      - "[D] 🇨🇳香港-i-Cable03"
+      - "[D] 🇭🇰香港-流媒体03"
+      - "[D] 🇭🇰香港-原生hkt高速03-1"
+      - "[D] 🇨🇳香港-原生htk高速2-3"
+      - "[D] 🇨🇳香港-原生htk高速2-2"
+      - "[D] 🇨🇳香港-原生htk高速1-1"
+      - "[D] 🇺🇸美国-拉斯维加斯原生01"
+      - "[D] 🇭🇰香港-流媒体02"
+      - "[D] 🇯🇵日本-流媒体05"
+      - "[D] 🇻🇳越南-原生01"
+      - "[D] 🇨🇳香港-原生htk高速1-2"
+      - "[D] 🇭🇰香港-原生hkt高速04-1"
+      - "[D] 🇺🇸美国-住宅02"
+      - "[D] 🇭🇰香港-hkb家宽2-1"
+      - "[D] 🇨🇳香港hkb家宽1-2"
+      - "[D] 🇬🇧英国-住宅01"
+      - "[D] 🇭🇰香港-hkb家宽2-2"
+      - "[D] 🇰🇷韩国-住宅01"
+      - "[C] 日本-东京-B3-36"
+      - "[C] 日本-东京-H2-186"
+      - "[C] 香港-H1-241"
+      - "[C] 香港-Y2-61"
+      - "[C] 美国-洛杉矶-B3-31"
+      - "[C] 加拿大-温哥华-B3-06"
+      - "[C] 荷兰-阿姆斯特丹-B3-16"
+      - "[C] 美国-洛杉矶-B1-26"
 
 rules:
   - "DOMAIN-SUFFIX,localhost,DIRECT"
